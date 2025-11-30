@@ -1,16 +1,26 @@
-# quizz_app
+Cara Instalasi & Menjalankan Aplikasi QuizMate
+1.	Clone Repository
+Pengguna bisa menyalin proyek ke laptop menggunakan perintah:
+git clone https://github.com/username/QuizMate.git
+Jika download ZIP:
+Download → Extract ZIP → Buka folder QuizMate
 
-A new Flutter project.
+2.	Buka di Android Studio > Klik Open Project > Pilih folder QuizMate 
 
-## Getting Started
+3.	Jalankan Aplikasi
+Ada dua cara:
+Emulator
+- Buka menu Device Manager
+- Pilih emulator (Pixel / Nexus)
+- Klik Run
+Device Android
+- Aktifkan Developer Mode & USB Debugging
+- Hubungkan ke laptop
+- Klik Run App
 
-This project is a starting point for a Flutter application.
+4.	Run the App
+Gunakan emulator Android Studio, atau
+Hubungkan smartphone → aktifkan mode developer → aktifkan USB Debugging → tekan "Run" di file main.dart
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+5.	Build APK (Optional)
+Build → Build APK → install app-debug.apk di perangkat Android.
